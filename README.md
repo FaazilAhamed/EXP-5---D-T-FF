@@ -15,8 +15,11 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 <img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/65034a51-5642-46ac-940a-f7ee975cea9c" />
 
 ## Design / RTL Program
+<img width="1920" height="1080" alt="Screenshot (80)" src="https://github.com/user-attachments/assets/bae05f5c-bbea-47d9-a8d1-b041aadc89b4" />
+
 
 ## Testbench Program
+<img width="1920" height="1080" alt="Screenshot (82)" src="https://github.com/user-attachments/assets/f63bfbb5-8bfd-43d8-8808-19e8d57191bd" />
 
 
 
@@ -72,12 +75,16 @@ The waveform should agree with the truth table.
 
 The D Flip-Flop and T Flip-Flop were realized using Verilog HDL:
 
+
 Q(next) = D   (D Flip-Flop)
 Q(next) = T ⊕ Q   (T Flip-Flop)
+
+<img width="645" height="542" alt="Screenshot 2026-11-16 085146(2)" src="https://github.com/user-attachments/assets/a74fd379-696e-408d-beae-d0dc0a689b1e" />
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 **## Output**
+<img width="1920" height="1080" alt="Screenshot (48)" src="https://github.com/user-attachments/assets/36afee76-7865-4bc6-b9f6-f3ed04bfb21c" />
 
 
 ## Viva-Voce Questions
